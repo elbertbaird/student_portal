@@ -1,0 +1,7 @@
+body { font-family: Arial, sans-serif; margin: 20px; }
+table { border-collapse: collapse; width: 100%; margin-top: 10px; }
+th, td { border: 1px solid #ddd; padding: 8px; }
+th { background: #f3f3f3; }
+.flashes li { list-style: none; padding: 6px; margin: 4px 0; border-radius: 4px; }
+.flashes li.success { background: #e0f7e9; color: #04643d; }
+.flashes li.warning { background: #fff4e6; color: #8a5b00; }

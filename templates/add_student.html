@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+  <h2>{{ 'Edit' if student else 'Add' }} Student</h2>
+  <form method="post">
+    {{ form.hidden_tag() }}
+    <p>{{ form.first_name.label }} {{ form.first_name() }}</p>
+    <p>{{ form.last_name.label }} {{ form.last_name() }}</p>
+    <p>{{ form.grade_level.label }} {{ form.grade_level() }}</p>
+    <p>{{ form.gpa.label }} {{ form.gpa() }}</p>
+    <p>{{ form.submit() }}</p>
+  </form>
+  <a href="{{ url_for('index') }}">Back</a>
+{% endblock %}

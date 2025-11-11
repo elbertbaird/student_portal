@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+.venv/
+env/
+venv/
+
+# IDE config
+.vscode/
+
+# Database file
+students.db
+
+# Environment variables
+.env
