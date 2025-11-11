@@ -8,6 +8,11 @@ Built for local/dev use — demonstrates Flask routes, forms, and a small SQLite
 - Simple search (by first/last name)
 - Server-side form validation (WTForms)
 - Small, easy-to-run single-file app structure suitable for demos
+- app.py - flask app and routes
+- models.py - SQLAlchemy models
+- forms.py - WTForms forms
+- templates/ - HTML templates
+- static/ - CSS and static assets
 
 ## Requirements
 - Python 3.8+  
